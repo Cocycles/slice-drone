@@ -1,8 +1,10 @@
 {
-  "name": "slice-drone",
-  "private": true,
+  "name": "@slice/drone",
+  "version": "3.1.0",
   "description": "The delivery drone that flies Slice Systems' pizzas to your door",
   "type": "module",
+  "main": "src/index.ts",
+  "bit": { "kind": "app" },
   "dependencies": {
     "@slice/dough": "^1.2.0",
     "@slice/oven": "^2.3.0",

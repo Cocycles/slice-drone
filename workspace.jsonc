@@ -1,0 +1,6 @@
+{
+  "teambit.workspace/workspace": {
+    "name": "slice-drone",
+    "defaultScope": "slice"
+  }
+}

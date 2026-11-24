@@ -7,6 +7,7 @@ We're the delivery team. We build on the kitchen team's packages (`@slice/oven`,
 something stops flying.
 
 ```
+src/index.ts     deliver(order): one delivery, start to finish
 src/flight/
 ├── pickup.ts    lands on the kitchen roof, bakes, takes off      uses bake()
 ├── crash.ts     what to do when pickup fails                     catches BurntPizzaError
