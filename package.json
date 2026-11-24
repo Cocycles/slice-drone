@@ -1,0 +1,11 @@
+{
+  "name": "slice-drone",
+  "private": true,
+  "description": "The delivery drone that flies Slice Systems' pizzas to your door",
+  "type": "module",
+  "dependencies": {
+    "@slice/dough": "^1.2.0",
+    "@slice/oven": "^2.3.0",
+    "@slice/toppings": "^1.8.0"
+  }
+}
