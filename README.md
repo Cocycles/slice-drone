@@ -35,3 +35,7 @@ On the kitchen's "Add pineapple 🍍" pull request:
 - `src/flight/route.ts` is **safe**: it only reads `HotPizza`, which didn't change
 
 We'd rather hear that in their pull request than from a drone hovering sideways over someone's house.
+
+> **Note:** the `@slice/*` packages live in [slice-kitchen](https://github.com/Cocycles/slice-kitchen) and
+> aren't published to npm, so `bitx status` here lists them as missing packages. bitx doesn't need them
+> installed: `--repo` reads this code as it is.
