@@ -1,4 +1,4 @@
-import type { HotPizza } from "@slice/oven";
+import type { HotPizza } from "@cocycles/slice.oven";
 
 const COOLING_PER_MINUTE = 4;
 

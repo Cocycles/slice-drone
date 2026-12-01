@@ -1,6 +1,6 @@
-import { knead, rest } from "@slice/dough";
-import { bake, type HotPizza } from "@slice/oven";
-import type { Topping } from "@slice/toppings";
+import { knead, rest } from "@cocycles/slice.dough";
+import { bake, type HotPizza } from "@cocycles/slice.oven";
+import type { Topping } from "@cocycles/slice.toppings";
 
 export interface Order {
   id: string;

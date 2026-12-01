@@ -1,4 +1,4 @@
-import type { Topping } from "@slice/toppings";
+import type { Topping } from "@cocycles/slice.toppings";
 
 /**
  * How far a topping shifts the drone's center of mass, in grams per slice.

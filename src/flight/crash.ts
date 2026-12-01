@@ -1,4 +1,4 @@
-import { BurntPizzaError } from "@slice/oven";
+import { BurntPizzaError } from "@cocycles/slice.oven";
 
 /** What the drone does when pickup fails. */
 export function onPickupError(error: unknown): "return-to-base" | "retry" {

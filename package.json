@@ -6,8 +6,8 @@
   "main": "src/index.ts",
   "bit": { "kind": "app" },
   "dependencies": {
-    "@slice/dough": "^1.2.0",
-    "@slice/oven": "^2.3.0",
-    "@slice/toppings": "^1.8.0"
+    "@cocycles/slice.dough": "^1.2.0",
+    "@cocycles/slice.oven": "^2.3.0",
+    "@cocycles/slice.toppings": "^1.8.0"
   }
 }
