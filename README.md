@@ -23,22 +23,26 @@ this repository (read-only: nothing installed, built or written here) and report
 code, file by file:
 
 ```sh
-# from slice-kitchen, on a branch
-bitx impact --offline --repo https://github.com/Cocycles/slice-drone
+# from slice-kitchen, on a pull request's branch
+bitx impact --offline --base origin/main --repo https://github.com/Cocycles/slice-drone
 ```
 
 On the kitchen's ["A pineapple-ready oven 🍍"](https://github.com/Cocycles/slice-kitchen/pull/1) pull request:
 
-- `src/flight/pickup.ts` **breaks**: it calls `bake(pizza)`, and `bake` now requires a `temperature`
-- `src/flight/crash.ts` **breaks**: it catches `BurntPizzaError`, which was renamed to `OvenError`
+- `src/flight/pickup.ts:12` **breaks**: it calls `bake(pizza)`, and `bake` now requires a `temperature` (TS2554)
+- `src/flight/crash.ts:1` **breaks**: it imports `BurntPizzaError`, which was renamed to `OvenError` (TS2305)
 - `src/flight/route.ts` is **safe**: it only reads `HotPizza`, which didn't change
 
+bitx type-checks our files against the kitchen's changed packages, so these are the errors we would get on our next
+upgrade.
+
 (Pineapple itself already shipped, responsibly, in [their PR #2](https://github.com/Cocycles/slice-kitchen/pull/2).
-bitx flagged `src/flight/balance.ts` there as **to review**: its `switch` has no case for pineapple. It's on our list.)
+bitx flagged `src/flight/balance.ts` there as **breaking**: its `switch` has no case for pineapple, so `balanceOffset`
+can now fall off its end (TS2366). It's on our list.)
 
 We'd rather hear that in their pull request than from a drone hovering sideways over someone's house.
 
 > **Note:** the `@cocycles/slice.*` packages live in [slice-kitchen](https://github.com/Cocycles/slice-kitchen)
 > and are released to the Bit Cloud scope cocycles.slice (`.npmrc` points `@cocycles` at Bit Cloud's registry).
-> Their packages aren't installable yet, so `bitx status` here lists them as missing packages. bitx doesn't need
+> They aren't installed in this repository, so `bitx status` here lists them as missing packages. bitx doesn't need
 > them installed: `--repo` reads this code as it is.
